@@ -1,0 +1,51 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+ /storage/app/firebase/*.json
+ /storage/app/firebase/*.pem
+ !/storage/app/firebase/README.txt
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+ 
+ # Environment variants
+ .env.local
+ .env.development
+ .env.testing
+ 
+ # Laravel cache (do not commit compiled cache files)
+ /bootstrap/cache/*
+ !/bootstrap/cache/.gitignore
+ 
+ # Tooling caches
+ .php-cs-fixer.cache
+ 
+ # Trae IDE workspace
+ /.trae/
+ 
+ # Firebase credentials and mobile configs (DO NOT COMMIT SECRETS)
+ firebase_service_account.json
+ service-account.json
+ credentials.json
+ google-services.json
+ GoogleService-Info.plist
+ .firebase/
+ firebase-debug.log
